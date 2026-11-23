@@ -1,4 +1,4 @@
-- title: '<i class="fas fa-shield-alt"></i><span style="margin-left: 0.3em;">Security and Privacy Analysis</span>'
+- title: '<i class="fas fa-shield-alt"></i><span style="margin-left: 0.3em;">AI Security</span>'
   papers:
   - 'Asymmetric Invertible Threat: Learning Reversible Privacy Defense for Face Recognition'
   - Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders
@@ -7,12 +7,6 @@
   - 'LURE: Latent Space Unblocking for Multi-Concept Reawakening in Diffusion Models'
   - A Novel Privacy-Enhancing Framework for Low-Dose CT Denoising
   - Inject Backdoor in Measured Data to Jeopardize Full-Stack Medical Image Analysis System
-- title: '<i class="fas fa-cloud"></i><span style="margin-left: 0.3em;">Federated Learning</span>'
-  papers:
-  - 'Patient-Level Anatomy Meets Scanning-Level Physics: Personalized Federated Low-Dose CT Denoising Empowered by Large Language Model'
-  - Enhancing Federated Learning through Exploring Filter-Aware Relationships and Personalizing Local Structures
-  - Hypernetwork-Based Physics-Driven Personalized Federated Learning for CT Imaging
-  - Dynamic Corrected Split Federated Learning with Homomorphic Encryption for U-Shaped Medical Image Networks
 - title: '<i class="fas fa-heartbeat"></i><span style="margin-left: 0.3em;">AI in Healthcare</span>'
   papers:
   - One CT Unified Model Training Framework to Rule All Scanning Protocols
@@ -23,6 +17,12 @@
   # - 'Double Banking on Knowledge: a Unified All-In-One Framework for Unpaired Multi-Modality Semi-Supervised Medical Image Segmentation'
     # - 'SOUL-Net: a Sparse and Low-Rank Unrolling Network for Spectral CT Image Reconstruction'
   # - 'RegFormer: a Local-Nonlocal Regularization-Based Model for Sparse-View CT Reconstruction'
+- title: '<i class="fas fa-cloud"></i><span style="margin-left: 0.3em;">Federated Learning</span>'
+  papers:
+  - 'Patient-Level Anatomy Meets Scanning-Level Physics: Personalized Federated Low-Dose CT Denoising Empowered by Large Language Model'
+  - Enhancing Federated Learning through Exploring Filter-Aware Relationships and Personalizing Local Structures
+  - Hypernetwork-Based Physics-Driven Personalized Federated Learning for CT Imaging
+  - Dynamic Corrected Split Federated Learning with Homomorphic Encryption for U-Shaped Medical Image Networks
 - title: '<i class="fas fa-fingerprint"></i><span style="margin-left: 0.3em;">Biometrics</span>'
   papers:
   - 'FedPalm: a General Federated Learning Framework for Closed-And Open-Set Palmprint Verification'
