@@ -11,7 +11,6 @@ tags:
 - '# AI in Healthcare'
 - '# Medical VQA'
 pub: AAAI Conference on Artificial Intelligence (AAAI)
-pub_post: '(Accepted)'
 abstract: SEAL introduces an auditable evidence-bottleneck pipeline for surgical video question answering.
 authors:
 - Naixuan Huang
