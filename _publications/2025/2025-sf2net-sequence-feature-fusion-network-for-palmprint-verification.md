@@ -4,7 +4,7 @@ date: 2025-01-01
 selected: false
 type: publication
 priority_author: false
-citation_count: 10
+citation_count: 11
 special_badges:
 - label: CCF-A
   color: '#c62828'

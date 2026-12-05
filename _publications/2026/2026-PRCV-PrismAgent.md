@@ -1,7 +1,7 @@
 ---
 title: 'PrismAgent: Illuminating Harm in Memes via a Zero-Shot Interpretable Multi-Agent Framework'
 date: 2026-07-10
-citation_count: 0
+citation_count: 1
 selected: false
 type: publication
 priority_author: false
