@@ -9,6 +9,7 @@
   - Inject Backdoor in Measured Data to Jeopardize Full-Stack Medical Image Analysis System
 - title: '<i class="fas fa-heartbeat"></i><span style="margin-left: 0.3em;">AI in Healthcare</span>'
   papers:
+  - 'TriEKB-Surg: Triadic Evolutionary Knowledge Bridging for Task-Heterogeneous Federated Surgical Video Understanding'
   - 'Patient-Level Anatomy Meets Scanning-Level Physics: Personalized Federated Low-Dose CT Denoising Empowered by Large Language Model'
   - One CT Unified Model Training Framework to Rule All Scanning Protocols
   - Low-Level Dataset Distillation for Medical Image Enhancement
