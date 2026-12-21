@@ -1,12 +1,3 @@
-- title: '<i class="fas fa-shield-alt"></i><span style="margin-left: 0.3em;">AI Security</span>'
-  papers:
-  - 'Asymmetric Invertible Threat: Learning Reversible Privacy Defense for Face Recognition'
-  - Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders
-  - 'Poisoned Distillation: Injecting Backdoors Into Distilled Datasets Without Raw Data Access'
-  - A Dual-Level Cancelable Framework for Palmprint Verification and Hack-Proof Data Storage
-  - 'LURE: Latent Space Unblocking for Multi-Concept Reawakening in Diffusion Models'
-  - A Novel Privacy-Enhancing Framework for Low-Dose CT Denoising
-  - Inject Backdoor in Measured Data to Jeopardize Full-Stack Medical Image Analysis System
 - title: '<i class="fas fa-heartbeat"></i><span style="margin-left: 0.3em;">AI in Healthcare</span>'
   papers:
   - 'TriEKB-Surg: Triadic Evolutionary Knowledge Bridging for Task-Heterogeneous Federated Surgical Video Understanding'
@@ -21,6 +12,15 @@
   # - 'Double Banking on Knowledge: a Unified All-In-One Framework for Unpaired Multi-Modality Semi-Supervised Medical Image Segmentation'
     # - 'SOUL-Net: a Sparse and Low-Rank Unrolling Network for Spectral CT Image Reconstruction'
   # - 'RegFormer: a Local-Nonlocal Regularization-Based Model for Sparse-View CT Reconstruction'
+- title: '<i class="fas fa-shield-alt"></i><span style="margin-left: 0.3em;">AI Security</span>'
+  papers:
+  - 'Asymmetric Invertible Threat: Learning Reversible Privacy Defense for Face Recognition'
+  - Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders
+  - 'Poisoned Distillation: Injecting Backdoors Into Distilled Datasets Without Raw Data Access'
+  - A Dual-Level Cancelable Framework for Palmprint Verification and Hack-Proof Data Storage
+  - 'LURE: Latent Space Unblocking for Multi-Concept Reawakening in Diffusion Models'
+  - A Novel Privacy-Enhancing Framework for Low-Dose CT Denoising
+  - Inject Backdoor in Measured Data to Jeopardize Full-Stack Medical Image Analysis System
 # - title: '<i class="fas fa-cloud"></i><span style="margin-left: 0.3em;">Federated Learning</span>'
 #   papers:
 #   - Enhancing Federated Learning through Exploring Filter-Aware Relationships and Personalizing Local Structures
