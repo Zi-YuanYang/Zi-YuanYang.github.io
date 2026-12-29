@@ -1,7 +1,7 @@
 ---
 title: Causal Gradient Intervention for Debiased and Evidence-Grounded Medical Visual Question Answering
 date: 2026-07-25
-citation_count: 0
+citation_count: 1
 selected: false
 type: publication
 priority_author: false

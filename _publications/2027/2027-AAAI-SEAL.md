@@ -1,6 +1,7 @@
 ---
 title: 'SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering'
 date: 2027-01-01
+citation_count: 0
 selected: false
 type: publication
 priority_author: false
