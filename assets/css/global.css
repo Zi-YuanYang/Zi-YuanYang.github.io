@@ -56,22 +56,10 @@ h1, h2, h3, h4, h5, h6,
     border-top-right-radius: 0.8rem !important;
 }
 
-.visitor-map {
-    position: relative;
-    width: 280px;
+.visitor-counter img {
     max-width: 100%;
-    aspect-ratio: 2 / 1;
-    margin: 0 auto;
-}
-
-/* Keep the map and its visitor markers together when the sidebar narrows. */
-.visitor-map > span {
-    position: absolute;
-    top: 0;
-    left: 0;
-    margin-right: 0 !important;
-    transform: scale(var(--visitor-map-scale, 1));
-    transform-origin: top left;
+    height: auto;
+    border: 0;
 }
 
 
