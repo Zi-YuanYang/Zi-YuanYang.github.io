@@ -1,6 +1,7 @@
 ---
 title: 'TriEKB-Surg: Triadic Evolutionary Knowledge Bridging for Task-Heterogeneous Federated Surgical Video Understanding'
 date: 2027-01-01
+citation_count: 0
 selected: true
 type: publication
 priority_author: true
